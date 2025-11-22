@@ -1,0 +1,22 @@
+body {
+    scroll-behavior: smooth;
+}
+
+.hero-section {
+    height: 100vh;
+    background: linear-gradient(to bottom, #000000c7, #000000d3), url('') center/cover no-repeat;
+}
+
+.skill-box {
+    padding: 15px;
+    background: #212529;
+    color: white;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.skill-box:hover {
+    background: #0dcaf0;
+    color: black;
+}
